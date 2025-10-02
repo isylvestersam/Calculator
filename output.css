@@ -619,6 +619,14 @@ video {
   --tw-gradient-to: #3B4664 var(--tw-gradient-to-position);
 }
 
+.darkTheme.bdy {
+  background-image: linear-gradient(to bottom, var(--tw-gradient-stops));
+  --tw-gradient-from: #3B4664 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(59 70 100 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+  --tw-gradient-to: #3B4664 var(--tw-gradient-to-position);
+}
+
 .darkTheme .display {
   --tw-bg-opacity: 1;
   background-color: rgb(24 31 50 / var(--tw-bg-opacity, 1));
@@ -708,6 +716,11 @@ video {
   background-color: rgb(230 230 230 / var(--tw-bg-opacity, 1));
 }
 
+.lightTheme.bdy {
+  --tw-bg-opacity: 1;
+  background-color: rgb(230 230 230 / var(--tw-bg-opacity, 1));
+}
+
 .lightTheme .display {
   --tw-bg-opacity: 1;
   background-color: rgb(238 238 238 / var(--tw-bg-opacity, 1));
@@ -781,6 +794,11 @@ video {
   background-color: rgb(23 6 42 / var(--tw-bg-opacity, 1));
 }
 
+.purpleTheme.bdy {
+  --tw-bg-opacity: 1;
+  background-color: rgb(23 6 42 / var(--tw-bg-opacity, 1));
+}
+
 .purpleTheme .display {
   --tw-bg-opacity: 1;
   background-color: rgb(30 8 54 / var(--tw-bg-opacity, 1));
@@ -819,6 +837,11 @@ video {
   margin-right: auto;
 }
 
+.my-auto {
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
 .mb-10 {
   margin-bottom: 2.5rem;
 }
@@ -851,20 +874,12 @@ video {
   height: 100%;
 }
 
-.max-h-screen {
-  max-height: 100vh;
-}
-
 .min-h-\[4\.5rem\] {
   min-height: 4.5rem;
 }
 
 .min-h-screen {
   min-height: 100vh;
-}
-
-.min-h-\[3\.5rem\] {
-  min-height: 3.5rem;
 }
 
 .w-16 {
@@ -887,8 +902,16 @@ video {
   flex-direction: column;
 }
 
+.items-start {
+  align-items: flex-start;
+}
+
 .items-center {
   align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
 }
 
 .justify-between {
@@ -934,6 +957,10 @@ video {
   padding-bottom: 2.25rem;
 }
 
+.pb-12 {
+  padding-bottom: 3rem;
+}
+
 .pr-6 {
   padding-right: 1.5rem;
 }
@@ -972,4 +999,20 @@ video {
 
 .font-bold {
   font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .md\:w-1\/2 {
+    width: 50%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .lg\:min-h-\[5rem\] {
+    min-height: 5rem;
+  }
+
+  .lg\:min-h-\[6rem\] {
+    min-height: 6rem;
+  }
 }

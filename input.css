@@ -17,6 +17,10 @@
         @apply bg-gradient-to-b from-[#3B4664] to-[#3B4664]
     }
 
+    .darkTheme.bdy{
+        @apply bg-gradient-to-b from-[#3B4664] to-[#3B4664]
+    }
+
     .darkTheme .display {
         @apply bg-[#181F32]
     }
@@ -56,6 +60,10 @@
         @apply bg-[#E6E6E6] 
     }
 
+    .lightTheme.bdy {
+        @apply bg-[#E6E6E6] 
+    }
+
     .lightTheme .display {
         @apply bg-[#EEEEEE]
     }
@@ -88,6 +96,10 @@
     }
 
     .purpleTheme .bkg {
+        @apply bg-[#17062A]
+    }
+
+    .purpleTheme.bdy {
         @apply bg-[#17062A]
     }
 
