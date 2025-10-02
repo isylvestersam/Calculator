@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components{
+    /* DARK THEME */
+    .darkTheme .headerText {
+    @apply text-white
+    }
+
+    .darkTheme .equalTo {
+        @apply bg-[#D13F30] text-white hover:bg-[#F96C5B];
+        box-shadow: 0 5px 0px rgb(143, 35, 22)
+    }
+
+    .darkTheme .bkg{
+        @apply bg-gradient-to-b from-[#3B4664] to-[#3B4664]
+    }
+
+    .darkTheme .display {
+        @apply bg-[#181F32]
+    }
+
+    .darkTheme .delReset {
+        @apply bg-[#647299] text-white hover:bg-[#A2B3E1] ;
+        box-shadow: 0 5px 0px rgb(64, 78, 117)
+    }
+
+    .darkTheme .inputBg {
+        @apply bg-[#242C43]
+    }
+
+    .darkTheme .all {
+        @apply bg-[#EAE3D9] text-[#44485C] hover:bg-[#FFFFFF] hover:scale-[0.97];
+        box-shadow: 0 5px 0px rgb(179, 165, 154)
+    }
+
+
+
+    /* LIGHTTheme . THEME */
+
+    .lightTheme .headerText{
+    @apply text-[#313126]
+    }
+
+    .lightTheme .delReset {
+        @apply bg-[#378285] text-white hover:bg-[#62B5BD] ;
+        box-shadow: 0 5px 0px rgb(21, 91, 97)
+    }
+    .lightTheme .equalTo {
+        @apply bg-[#C85401] text-white hover:bg-[#FF8B38];
+        box-shadow: 0 5px 0px rgb(131, 50, 0)
+    }
+
+    .lightTheme .bkg {
+        @apply bg-[#E6E6E6] 
+    }
+
+    .lightTheme .display {
+        @apply bg-[#EEEEEE]
+    }
+
+    .lightTheme .inputBg {
+        @apply bg-[#D3CDCD]
+    }
+
+    .lightTheme .all {
+        @apply bg-[#E8E7E3] text-[#3F3F36] hover:bg-[#FFFFFF] hover:scale-[0.97];
+        box-shadow: 0 5px 0px rgb(165, 159, 144)
+    }
+
+
+
+
+    /* PURPLETheme . THEME */
+
+    .purpleTheme .headerText {
+    @apply text-[#FFF451]
+    }
+
+    .purpleTheme .delReset {
+        @apply bg-[#56077C] text-white hover:bg-[#8631B0] ;
+        box-shadow: 0 5px 0px rgb(192, 21, 246)
+    }
+    .purpleTheme .equalTo {
+        @apply bg-[#00DECF] text-[#003538] hover:bg-[#94FFF9];
+        box-shadow: 0 5px 0px rgb(109, 247, 239)
+    }
+
+    .purpleTheme .bkg {
+        @apply bg-[#17062A]
+    }
+
+    .purpleTheme .display {
+        @apply bg-[#1E0836]
+    }
+
+    .purpleTheme .inputBg {
+        @apply bg-[#1E0836]
+    }
+
+    .purpleTheme .all {
+        @apply bg-[#331B4D] text-[#FFE63D] hover:bg-[#6B34AC] hover:scale-[0.97];
+        box-shadow: 0 5px 0px rgb(137, 29, 160)
+    }
+}

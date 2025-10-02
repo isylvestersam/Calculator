@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+    <title>Calc</title>
+</head>
+<body class="font-spartan darkTheme bkg">
+    <div class="container bkg flex flex-col mx-auto px-7 pt-12 min-h-screen max-h-screen">
+
+        <!-- Header and ThemeToggle -->
+        <div class="flex justify-between items-center mb-10">
+            <h3 class="font-bold text-4xl  headerText">calc</h3>
+            <div class="flex gap-4 items-center">
+                <p class=" headerText text-sm">THEME</p>
+                <div>
+                    <input type="range" name="" id="" min="1" max="3" value="1" class="w-16 themeToggle">
+                </div>
+            </div>
+        </div>
+
+        <!-- Display -->
+        <div class="flex  display rounded-xl py-6 mb-4 overflow-y-auto">
+            <p class="displayText headerText font-bold text-[2.8rem] ml-auto pr-6">0</p>
+        </div>
+
+        <!-- Input Section -->
+        <div class="mt-auto mb-auto  inputBg rounded-xl px-7 py-9 grid grid-cols-4 grid-rows-5 gap-5 w-full h-full mx-auto ">
+            <button class="seven all btn text-4xl font-bold min-h-[4.5rem] rounded-md">7</button>
+            <button class="eight all btn text-4xl font-bold min-h-[4.5rem] rounded-md">8</button>
+            <button class="nine all btn text-4xl font-bold min-h-[4.5rem] rounded-md">9</button>
+            <button class="del delReset text-2xl font-bold min-h-[4.5rem] rounded-md">DEL</button>
+
+            <button class="four all btn text-4xl font-bold min-h-[4.5rem] rounded-md">4</button>
+            <button class="five all btn text-4xl font-bold min-h-[4.5rem] rounded-md">5</button>
+            <button class="six all btn text-4xl font-bold min-h-[4.5rem] rounded-md">6</button>
+            <button class="add all btn text-4xl font-bold min-h-[4.5rem] rounded-md">+</button>
+
+            <button class="one all btn text-4xl font-bold min-h-[4.5rem] rounded-md">1</button>
+            <button class="two all btn text-4xl font-bold min-h-[4.5rem] rounded-md">2</button>
+            <button class="three all btn text-4xl font-bold min-h-[4.5rem] rounded-md">3</button>
+            <button class="subtract all btn text-4xl font-bold min-h-[4.5rem] rounded-md">-</button>
+
+            <button class="decimal all btn text-4xl font-bold min-h-[4.5rem] rounded-md ">.</button>
+            <button class="zero all btn text-4xl font-bold min-h-[4.5rem] rounded-md">0</button>
+            <button class="divide all btn text-4xl font-bold min-h-[4.5rem] rounded-md">/</button>
+            <button class="multiply all btn text-4xl font-bold min-h-[4.5rem] rounded-md">x</button>
+
+            <button class="reset delReset font-bold rounded-lg text-xl col-span-2">RESET</button>
+            <button class="equalTo font-bold rounded-lg text-2xl col-span-2">=</button>
+
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
